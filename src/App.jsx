@@ -281,7 +281,7 @@ const RSVP = () => {
     <section id="presenca" className="bg-white py-24 px-6 border-b border-gray-100">
       <div className="max-w-xl mx-auto text-center bg-[#FDF9F9] p-10 md:p-14 shadow-sm border border-gray-50">
         <h2 className="text-3xl md:text-4xl font-serif mb-4">Confirme sua Presença</h2>
-        <p className="text-sm text-gray-500 font-light mb-8">Por favor, confirme sua presença até o dia 01 de Dezembro.</p>
+        
         
         <form onSubmit={handleRSVP} className="flex flex-col gap-5">
           <input 
